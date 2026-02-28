@@ -1,0 +1,117 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:34.98,0:00:36.98,Default,,0,0,0,,{\i1}[crickets chirping]{\i0}
+Dialogue: 0,0:00:43.48,0:00:44.48,Default,,0,0,0,,{\i1}[squeaking]{\i0}
+Dialogue: 0,0:00:45.60,0:00:48.18,Default,,0,0,0,,{\i1}Five minutes to objective.{\i0}\N{\i1}Stay sharp, metalheads.{\i0}
+Dialogue: 0,0:00:48.27,0:00:50.69,Default,,0,0,0,,{\i1}Copy that! Countdown to mayhem.{\i0}
+Dialogue: 0,0:00:50.77,0:00:52.90,Default,,0,0,0,,{\i1}-We gonna let Rookie in on this?{\i0}\N{\i1}-Depends.{\i0}
+Dialogue: 0,0:00:52.98,0:00:56.27,Default,,0,0,0,,{\i1}-Hey, Rookie, your balls dropped yet?{\i0}\N{\i1}-What? {\i0}
+Dialogue: 0,0:00:56.35,0:00:58.27,Default,,0,0,0,,{\i1}Fuck you, Sui. I'm ready.{\i0}
+Dialogue: 0,0:00:58.35,0:01:01.81,Default,,0,0,0,,{\i1}You'll get your chance, boy, don't worry.{\i0}\N{\i1}We on schedule, Bob?{\i0}
+Dialogue: 0,0:01:01.89,0:01:04.60,Default,,0,0,0,,{\i1}[Bob the Robot] Affirmative.{\i0}\N{\i1}It appears the cargo is in the front car.{\i0}
+Dialogue: 0,0:01:04.69,0:01:06.86,Default,,0,0,0,,{\i1}Hey, Hawk, what are we stealing, anyway?{\i0}
+Dialogue: 0,0:01:06.94,0:01:08.36,Default,,0,0,0,,{\i1}It's a microchip, kid.{\i0}
+Dialogue: 0,0:01:08.44,0:01:10.94,Default,,0,0,0,,{\i1}[Hawk] {\i0}<span style="style2">Wanna know what that {\i0}\N<span style="style2">looks like? Your head's full of 'em.{\i0}
+Dialogue: 0,0:01:11.02,0:01:13.40,Default,,0,0,0,,{\i1}[Bob] Don't forget {\i0}\N{\i1}to look out for guards in the rear car.{\i0}
+Dialogue: 0,0:01:13.48,0:01:15.73,Default,,0,0,0,,{\i1}[thumping electronic music plays]{\i0}
+Dialogue: 0,0:01:18.77,0:01:20.94,Default,,0,0,0,,{\an8}{\i1}[Hawk] Contact. {\i0}\N{\i1}Move up and match velocity.{\i0}
+Dialogue: 0,0:01:21.02,0:01:21.90,Default,,0,0,0,,{\i1}In position.{\i0}
+Dialogue: 0,0:01:21.98,0:01:23.36,Default,,0,0,0,,{\i1}I got a position for you.{\i0}
+Dialogue: 0,0:01:23.44,0:01:26.36,Default,,0,0,0,,{\i1}Really? Does it involve shoving my gun{\i0}
+Dialogue: 0,0:01:26.44,0:01:28.19,Default,,0,0,0,,{\i1}-up your ass?{\i0}\N{\i1}-[laughs]{\i0}
+Dialogue: 0,0:01:28.27,0:01:30.02,Default,,0,0,0,,{\i1}-{\i0}<span style="style1">[Hawk] {\i0}{\i1}We good to go, Bob?{\i0}\N<span style="style1">-[Bob] Roger that.{\i0}
+Dialogue: 0,0:01:30.10,0:01:31.56,Default,,0,0,0,,{\i1}The target is in the blind spot.{\i0}
+Dialogue: 0,0:01:31.64,0:01:34.06,Default,,0,0,0,,{\i1}You got till it reaches{\i0}\N{\i1}the other side of the tunnel to get in,{\i0}
+Dialogue: 0,0:01:34.14,0:01:36.06,Default,,0,0,0,,{\i1}-make the grab and get out.{\i0}\N{\i1}-Move out.{\i0}
+Dialogue: 0,0:01:38.02,0:01:41.35,Default,,0,0,0,,{\i1}Sui, Rookie, plant the magnetic mines{\i0}\N{\i1}on the guard car.{\i0}
+Dialogue: 0,0:01:41.44,0:01:43.19,Default,,0,0,0,,{\i1}[sarcastically] Great idea, boss.{\i0}
+Dialogue: 0,0:01:43.27,0:01:46.35,Default,,0,0,0,,{\i1}Give the high explosives to the lunatic{\i0}\N{\i1}and the new guy.{\i0}
+Dialogue: 0,0:01:46.44,0:01:47.86,Default,,0,0,0,,{\i1}What could go wrong?{\i0}
+Dialogue: 0,0:01:47.98,0:01:50.44,Default,,0,0,0,,{\i1}Ah, shut your grease trap. I got this.{\i0}
+Dialogue: 0,0:01:59.06,0:02:00.56,Default,,0,0,0,,{\i1}[Sui] Last one.{\i0}
+Dialogue: 0,0:02:02.52,0:02:04.10,Default,,0,0,0,,{\i1}-[squeals]{\i0}\N{\i1}-Ah ,shit!{\i0}
+Dialogue: 0,0:02:06.02,0:02:07.19,Default,,0,0,0,,{\i1}[beeping]{\i0}
+Dialogue: 0,0:02:08.35,0:02:09.68,Default,,0,0,0,,{\i1}[tires screeching]{\i0}
+Dialogue: 0,0:02:11.85,0:02:14.52,Default,,0,0,0,,{\i1}[alarm throbs]{\i0}
+Dialogue: 0,0:02:14.77,0:02:18.27,Default,,0,0,0,,{\i1}-What the fuck was that explosion?{\i0}\N{\i1}-Hate to say I told you so.{\i0}
+Dialogue: 0,0:02:22.35,0:02:23.93,Default,,0,0,0,,{\i1}Give us some covering fire, Kali.{\i0}
+Dialogue: 0,0:02:29.10,0:02:30.43,Default,,0,0,0,,{\i1}On the roof!{\i0}
+Dialogue: 0,0:02:31.27,0:02:32.27,Default,,0,0,0,,{\i1}[groans]{\i0}
+Dialogue: 0,0:02:32.94,0:02:33.94,Default,,0,0,0,,{\i1}That does it.{\i0}
+Dialogue: 0,0:02:34.02,0:02:36.02,Default,,0,0,0,,{\i1}[Kali] Wait! Just blow the mines...{\i0}
+Dialogue: 0,0:02:36.10,0:02:38.10,Default,,0,0,0,,{\i1}-[roars]{\i0}\N{\i1}-...you suicidal fuck.{\i0}
+Dialogue: 0,0:02:40.35,0:02:43.52,Default,,0,0,0,,{\i1}We're almost at the tunnel.{\i0}\N{\i1}We need to blow those mines now!{\i0}
+Dialogue: 0,0:02:44.06,0:02:45.64,Default,,0,0,0,,{\i1}Sui's not... clear.{\i0}
+Dialogue: 0,0:02:45.73,0:02:46.90,Default,,0,0,0,,{\i1}[Sui] Don't worry about me.{\i0}
+Dialogue: 0,0:02:48.10,0:02:49.06,Default,,0,0,0,,{\i1}Do it, Hawk!{\i0}
+Dialogue: 0,0:02:49.14,0:02:50.10,Default,,0,0,0,,{\i1}[beeps]{\i0}
+Dialogue: 0,0:03:02.81,0:03:03.64,Default,,0,0,0,,{\i1}Whoa!{\i0}
+Dialogue: 0,0:03:03.73,0:03:05.61,Default,,0,0,0,,{\i1}Well, that wasn't so...{\i0}
+Dialogue: 0,0:03:06.23,0:03:07.15,Default,,0,0,0,,{\i1}hard.{\i0}
+Dialogue: 0,0:03:08.56,0:03:09.39,Default,,0,0,0,,{\i1}Hawk!{\i0}
+Dialogue: 0,0:03:09.89,0:03:12.22,Default,,0,0,0,,{\i1}[Bob] Shit, did I mention {\i0}\N{\i1}the automatic guns?{\i0}
+Dialogue: 0,0:03:12.73,0:03:13.81,Default,,0,0,0,,{\i1}[engine roars]{\i0}
+Dialogue: 0,0:03:19.94,0:03:21.94,Default,,0,0,0,,{\i1}No, Bob, you didn't.{\i0}
+Dialogue: 0,0:03:23.56,0:03:25.10,Default,,0,0,0,,{\i1}Okay, let's pick it up.{\i0}
+Dialogue: 0,0:03:25.19,0:03:28.52,Default,,0,0,0,,{\i1}If this truck makes it through{\i0}\N{\i1}that tunnel, we are all fucked.{\i0}
+Dialogue: 0,0:03:29.56,0:03:31.85,Default,,0,0,0,,{\i1}[Sui] Rookie, get your lug-nuts up here.{\i0}
+Dialogue: 0,0:03:32.98,0:03:36.02,Default,,0,0,0,,{\i1}[Bob] Uh, wait a second.{\i0}\N{\i1}I'm getting a new energy reading.{\i0}
+Dialogue: 0,0:03:36.10,0:03:37.06,Default,,0,0,0,,{\i1}Oh, shit.{\i0}
+Dialogue: 0,0:03:37.44,0:03:41.61,Default,,0,0,0,,{\i1}Uh, fellas? I think Bob missed {\i0}\N{\i1}another detail about the defenses.{\i0}
+Dialogue: 0,0:03:42.02,0:03:43.81,Default,,0,0,0,,{\i1}What do you mean, Kali? I don't--{\i0}
+Dialogue: 0,0:03:47.98,0:03:49.27,Default,,0,0,0,,{\i1}Holy fucking shit! {\i0}
+Dialogue: 0,0:03:49.35,0:03:51.77,Default,,0,0,0,,{\i1}Hey, that was my friend{\i0}\N{\i1}you just dismantled,{\i0}
+Dialogue: 0,0:03:51.85,0:03:53.68,Default,,0,0,0,,{\i1}you giant walking dildo.{\i0}
+Dialogue: 0,0:03:53.77,0:03:56.10,Default,,0,0,0,,{\i1}[menacing music plays]{\i0}
+Dialogue: 0,0:04:02.52,0:04:04.44,Default,,0,0,0,,{\i1}Rookie, get below deck now.{\i0}
+Dialogue: 0,0:04:09.35,0:04:10.56,Default,,0,0,0,,{\i1}Ohh.  {\i0}
+Dialogue: 0,0:04:11.06,0:04:13.39,Default,,0,0,0,,{\i1}Looks like this is your stop, big guy.{\i0}
+Dialogue: 0,0:04:16.69,0:04:18.23,Default,,0,0,0,,{\i1}-[Sui laughs]{\i0}\N{\i1}-[tires screeching]{\i0}
+Dialogue: 0,0:04:25.10,0:04:26.14,Default,,0,0,0,,{\i1}Huh?  {\i0}
+Dialogue: 0,0:04:27.14,0:04:28.47,Default,,0,0,0,,{\i1}Kali, look out!{\i0}
+Dialogue: 0,0:04:34.60,0:04:35.43,Default,,0,0,0,,{\i1}Kali!  {\i0}
+Dialogue: 0,0:04:36.02,0:04:37.69,Default,,0,0,0,,{\i1}[shouts] Fucker!{\i0}
+Dialogue: 0,0:04:40.14,0:04:41.43,Default,,0,0,0,,{\i1}[Bob] It's too heavily armored.{\i0}
+Dialogue: 0,0:04:41.52,0:04:44.27,Default,,0,0,0,,{\i1}You'll have to get inside{\i0}\N{\i1}and take out the defense CPU.{\i0}
+Dialogue: 0,0:04:45.06,0:04:46.94,Default,,0,0,0,,{\i1}Rookie, blow its brains out.{\i0}
+Dialogue: 0,0:04:47.81,0:04:49.77,Default,,0,0,0,,{\i1}-Copy that.{\i0}\N{\i1}-[beeping]{\i0}
+Dialogue: 0,0:04:53.64,0:04:55.02,Default,,0,0,0,,{\i1}[siren blares]{\i0}
+Dialogue: 0,0:04:57.23,0:05:01.11,Default,,0,0,0,,{\i1}[slowed] M-o-t-h-e-r-f-u-c-k-e-r!{\i0}
+Dialogue: 0,0:05:03.35,0:05:04.56,Default,,0,0,0,,{\i1}[Rookie panting]{\i0}
+Dialogue: 0,0:05:08.39,0:05:10.56,Default,,0,0,0,,{\i1}[Sui] Come on! You little pussy!{\i0}
+Dialogue: 0,0:05:11.31,0:05:14.19,Default,,0,0,0,,{\i1}God damn it, Rookie!{\i0}\N{\i1}What are you waiting for?{\i0}
+Dialogue: 0,0:05:14.27,0:05:16.19,Default,,0,0,0,,{\i1}Destroy this fucker's CPU.{\i0}
+Dialogue: 0,0:05:19.19,0:05:20.32,Default,,0,0,0,,{\i1}[grunts]{\i0}
+Dialogue: 0,0:05:25.81,0:05:27.52,Default,,0,0,0,,{\i1}[shouting] Oh, fuck!  {\i0}
+Dialogue: 0,0:05:28.27,0:05:29.23,Default,,0,0,0,,{\i1}[gasps]{\i0}
+Dialogue: 0,0:05:30.23,0:05:33.48,Default,,0,0,0,,{\i1}[doom-laden music plays]{\i0}
+Dialogue: 0,0:05:38.06,0:05:38.94,Default,,0,0,0,,{\i1}[grunts]{\i0}
+Dialogue: 0,0:05:42.19,0:05:43.02,Default,,0,0,0,,{\i1}[gasps]{\i0}
+Dialogue: 0,0:05:43.10,0:05:44.02,Default,,0,0,0,,{\i1}[alarm blaring]{\i0}
+Dialogue: 0,0:05:59.27,0:06:01.90,Default,,0,0,0,,{\i1}[somber electronic music plays]{\i0}
+Dialogue: 0,0:06:10.69,0:06:11.57,Default,,0,0,0,,{\i1}[groans]{\i0}
+Dialogue: 0,0:06:11.64,0:06:13.64,Default,,0,0,0,,{\i1}[whirring]{\i0}
+Dialogue: 0,0:06:36.06,0:06:37.60,Default,,0,0,0,,{\i1}[approaching engine]{\i0}
+Dialogue: 0,0:06:38.10,0:06:39.93,Default,,0,0,0,,{\i1}[Bob] {\i0}<span style="style2">Holy shit, what a mess.{\i0}
+Dialogue: 0,0:06:40.35,0:06:41.81,Default,,0,0,0,,{\i1}What happened, Rookie?{\i0}
+Dialogue: 0,0:06:42.02,0:06:44.10,Default,,0,0,0,,{\i1}Mission accomplished, I guess.{\i0}
+Dialogue: 0,0:06:44.98,0:06:46.44,Default,,0,0,0,,{\i1}I've got the chip, but...{\i0}
+Dialogue: 0,0:06:47.02,0:06:47.98,Default,,0,0,0,,{\i1}everyone else...{\i0}
+Dialogue: 0,0:06:48.85,0:06:52.39,Default,,0,0,0,,{\i1}[chuckling] Don't worry, kid.{\i0}\N{\i1}I cried my first time too.{\i0}
+Dialogue: 0,0:06:52.48,0:06:54.40,Default,,0,0,0,,{\i1}Sui? What?{\i0}
+Dialogue: 0,0:06:54.48,0:06:57.98,Default,,0,0,0,,{\i1}Bob always makes a full backup of{\i0}\N{\i1}our brains before each mission.{\i0}
+Dialogue: 0,0:06:58.06,0:07:03.06,Default,,0,0,0,,{\i1}And Sui's brains, well, they don't take{\i0}\N{\i1}too much space on the old hard drive.{\i0}
+Dialogue: 0,0:07:03.14,0:07:04.60,Default,,0,0,0,,{\i1}I thought you were all dead.{\i0}
+Dialogue: 0,0:07:05.06,0:07:08.77,Default,,0,0,0,,{\i1}You should have read your contract, kid.{\i0}\N{\i1}Now come on, let's get outta here.{\i0}
+Dialogue: 0,0:07:09.77,0:07:11.77,Default,,0,0,0,,{\i1}[thumping electronic music plays]{\i0}
